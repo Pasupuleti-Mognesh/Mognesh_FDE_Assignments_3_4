@@ -24,4 +24,4 @@ Assignment 4 contains Python code to create the fde_assignment4 schema and eight
 
 For a direct Python connection, use the Supabase Session pooler URI in the notebook's hidden prompt. Alternatively, set FDE_DATABASE_URL privately. The notebook uses certificate and hostname verification. Connection instructions are available in the [Supabase documentation](https://supabase.com/docs/guides/database/connecting-to-postgres).
 
-The notebooks and supporting files are ready to upload together to GitHub and submit on Google Classroom.
+
